@@ -4,7 +4,9 @@
 
 How quickly do clients return, and how much paid revenue comes after their first visit?
 
-![Interactive dashboard preview](Daffodil_Retention.png)
+**[Explore the live Tableau Public dashboard](https://public.tableau.com/app/profile/rebecca.scharf/viz/DaffodilCottageClientRetentionLoyaltyAnalysis/DaffodilCottageClientretention)**
+
+[![Offline dashboard preview](Daffodil_Retention.png)](https://public.tableau.com/app/profile/rebecca.scharf/viz/DaffodilCottageClientRetentionLoyaltyAnalysis/DaffodilCottageClientretention)
 
 [Tableau workbook](Daffodil_Retention_Desktop.twbx) · [Offline interactive dashboard](Daffodil_Retention.html) · [SQL](analysis.sql) · [SQLite database](daffodil_client_retention.db)
 

@@ -8,9 +8,9 @@ How quickly do clients return, and how much paid revenue comes after their first
 
 [![Offline dashboard preview](Daffodil_Retention.png)](https://public.tableau.com/app/profile/rebecca.scharf/viz/DaffodilCottageClientRetentionLoyaltyAnalysis/DaffodilCottageClientretention)
 
-[Earlier desktop workbook](Daffodil_Retention_Desktop.twbx) · [Offline interactive dashboard](Daffodil_Retention.html) · [SQL](analysis.sql) · [SQLite database](daffodil_client_retention.db)
+[Download the Tableau workbook](Daffodil_Retention_Desktop.twbx) · [Offline interactive dashboard](Daffodil_Retention.html) · [SQL](analysis.sql) · [SQLite database](daffodil_client_retention.db)
 
-For the latest workbook, open the live dashboard above and choose **Download → Tableau Workbook**. The live version displays repeat and eligible client counts on separate lines beneath the two main figures. The earlier desktop copy uses the same data and calculations with single-line labels.
+The workbook was exported from Tableau Public after the spacing update. The Clients and 90-day return cards show their supporting counts on separate lines.
 
 Download the HTML file and open it in a browser to filter by acquisition channel, household type and quarter of first visit. The screenshot shows the browser version. The Tableau workbook has its own desktop and phone layouts.
 
@@ -44,4 +44,4 @@ The [financial project](https://github.com/rebeccascharf/daffodil-cottage-busine
 
 From this directory run `python rebuild.py` with Python 3.10 or later and SQLite 3.25 or later. No external packages are required. The script rebuilds the database and [result tables](results), verifies client counts and checks each client's dates, eligibility, repeat status and payments independently against the inputs. Use `SELECT * FROM return_curve` for cumulative rates or `SELECT * FROM clients_summary` for client-level data.
 
-The dashboard files are snapshots. After input changes, update the packaged CSV and refresh the Hyper extract in Tableau and regenerate the browser view before comparing versions. The browser version was checked against SQLite for all 336 filter combinations. The workbook was checked for data integrity, worksheet references and layout bounds. All 125 rows and 17 fields were read back from the packaged Hyper extract and matched the SQLite export. The packaged workbook opens in Tableau Public Desktop.
+The dashboard files are snapshots. After input changes, rebuild the CSV results and refresh the Hyper extract in Tableau and regenerate the browser view before comparing versions. The browser version was checked against SQLite for all 336 filter combinations. The workbook was checked for data integrity, worksheet references and layout bounds. All 125 rows and 17 fields were read back from the packaged Hyper extract and matched the SQLite export. The live Tableau Public dashboard was checked after publication.

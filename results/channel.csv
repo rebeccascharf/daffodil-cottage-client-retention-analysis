@@ -1,0 +1,8 @@
+channel,clients,repeat_clients,eligible_90,returns_90,rate_90,paid,observed_value,repeat_paid
+Community,8,7,6,4,66.7,4793.88,599.24,3576.13
+Content Marketing,20,18,17,11,64.7,10108.5,505.43,8725.25
+Organic Search,21,18,20,14,70.0,13178.18,627.53,11959.93
+Partner Referral,9,8,8,5,62.5,4548.12,505.35,2216.37
+Referral,27,24,24,17,70.8,17627.01,652.85,14968.88
+Retention,9,9,9,9,100.0,7146.11,794.01,6543.61
+Social,31,26,28,17,60.7,14915.25,481.14,11258.06

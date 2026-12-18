@@ -1,0 +1,5 @@
+frequency,clients,repeat_clients,eligible_90,returns_90,rate_90,paid,observed_value,repeat_paid
+1 visit,15,0,9,0,0.0,1189.0,79.27,0.0
+2–3 visits,23,23,22,14,63.6,6047.62,262.94,2526.12
+4–6 visits,39,39,34,19,55.9,17397.5,446.09,13815.62
+7+ visits,48,48,47,44,93.6,47682.93,993.39,42906.49

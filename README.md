@@ -8,7 +8,9 @@ How quickly do clients return, and how much paid revenue comes after their first
 
 [![Offline dashboard preview](Daffodil_Retention.png)](https://public.tableau.com/app/profile/rebecca.scharf/viz/DaffodilCottageClientRetentionLoyaltyAnalysis/DaffodilCottageClientretention)
 
-[Tableau workbook](Daffodil_Retention_Desktop.twbx) · [Offline interactive dashboard](Daffodil_Retention.html) · [SQL](analysis.sql) · [SQLite database](daffodil_client_retention.db)
+[Earlier desktop workbook](Daffodil_Retention_Desktop.twbx) · [Offline interactive dashboard](Daffodil_Retention.html) · [SQL](analysis.sql) · [SQLite database](daffodil_client_retention.db)
+
+For the latest workbook, open the live dashboard above and choose **Download → Tableau Workbook**. The live version displays repeat and eligible client counts on separate lines beneath the two main figures. The earlier desktop copy uses the same data and calculations with single-line labels.
 
 Download the HTML file and open it in a browser to filter by acquisition channel, household type and quarter of first visit. The screenshot shows the browser version. The Tableau workbook has its own desktop and phone layouts.
 
